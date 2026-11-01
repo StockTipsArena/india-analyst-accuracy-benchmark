@@ -1,0 +1,36 @@
+{
+  "name": "india-analyst-accuracy-benchmark",
+  "title": "Indian Equity Analyst Recommendations & Horizon Outcome Benchmark Dataset (NSE)",
+  "description": "Empirical benchmark of 27,954 public Indian equity (NSE) stock recommendations across 1,236 stocks and 303 tracked brokerages/analysts, scored against NSE OHLCV candle data.",
+  "homepage": "https://stocktipsarena.com",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "NSE",
+    "Indian Stock Market",
+    "SEBI Research Analysts",
+    "Stock Price Targets",
+    "Quantitative Finance"
+  ],
+  "resources": [
+    {
+      "name": "horizon_outcomes_2026",
+      "path": "data/horizon_outcomes_2026.csv",
+      "format": "csv"
+    },
+    {
+      "name": "sector_outcomes_2026",
+      "path": "data/sector_outcomes_2026.csv",
+      "format": "csv"
+    },
+    {
+      "name": "stock_consensus_top60_2026",
+      "path": "data/stock_consensus_top60_2026.csv",
+      "format": "csv"
+    },
+    {
+      "name": "benchmark_summary_2026",
+      "path": "data/benchmark_summary_2026.json",
+      "format": "json"
+    }
+  ]
+}

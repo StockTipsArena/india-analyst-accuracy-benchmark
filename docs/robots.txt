@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://stocktipsarena.github.io/india-analyst-accuracy-benchmark/sitemap.xml

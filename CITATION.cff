@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Indian Equity Analyst Recommendations & Horizon Outcome Benchmark Dataset (NSE 2025-2026)"
+message: "If you use this dataset or methodology in research or quantitative models, please cite StockTipsArena."
+type: dataset
+authors:
+  - name: "StockTipsArena Research"
+    website: "https://stocktipsarena.com"
+url: "https://stocktipsarena.com"
+repository-code: "https://github.com/StockTipsArena/india-analyst-accuracy-benchmark"
+license: CC-BY-4.0
+version: "2026.11"
+date-released: "2026-11-01"
+keywords:
+  - indian-stock-market
+  - nse
+  - sebi
+  - analyst-recommendations
+  - quantitative-finance
+  - stock-price-target
