@@ -1,19 +1,13 @@
 cff-version: 1.2.0
-title: "Indian Equity Analyst Recommendations & Horizon Outcome Benchmark Dataset (NSE 2025-2026)"
-message: "If you use this dataset or methodology in research or quantitative models, please cite StockTipsArena."
+title: "StockTipsArena Call Outcomes Study (snapshot of 30 November 2026)"
+message: "Please do not cite the 1 November 2026 version. It contained errors and is withdrawn. If you cite this version, include the data notice and what the study covers."
+abstract: "Data extraction errors are possible. Calls were extracted automatically, and the full dataset has not been hand-verified. Companies, analysts, prices, dates, call types or horizons may be wrong. These figures describe only calls recorded by StockTipsArena that met this study's rules. They do not measure all analysts or sources, or predict future results."
 type: dataset
 authors:
-  - name: "StockTipsArena Research"
+  - name: "StockTipsArena"
     website: "https://stocktipsarena.com"
-url: "https://stocktipsarena.com"
+url: "https://stocktipsarena.com/press"
 repository-code: "https://github.com/StockTipsArena/india-analyst-accuracy-benchmark"
 license: CC-BY-4.0
-version: "2026.11"
-date-released: "2026-11-01"
-keywords:
-  - indian-stock-market
-  - nse
-  - sebi
-  - analyst-recommendations
-  - quantitative-finance
-  - stock-price-target
+version: "2026-11-30"
+date-released: "2026-11-30"

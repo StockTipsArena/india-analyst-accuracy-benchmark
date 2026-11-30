@@ -1,7 +1,0 @@
-active_calls,avg_realized_pnl_pct,distinct_stocks,expired,resolved_calls,sector,sl_hit,target_hit,target_hit_rate_resolved_pct,total_calls
-116,1.48,2,137,279,Banking,74,68,24.37,395
-76,0.47,3,94,285,IT,55,136,47.72,361
-41,3.31,1,42,126,Telecom,24,60,47.62,167
-53,-1.1,1,35,63,Energy,20,8,12.7,116
-25,-8.43,1,40,60,FMCG,11,9,15,85
-9,-0.06,1,12,38,Conglomerate,17,9,23.68,47

@@ -1,35 +1,24 @@
 {
-  "name": "india-analyst-accuracy-benchmark",
-  "title": "Indian Equity Analyst Recommendations & Horizon Outcome Benchmark Dataset (NSE)",
-  "description": "Empirical benchmark of 27,954 public Indian equity (NSE) stock recommendations across 1,236 stocks and 303 tracked brokerages/analysts, scored against NSE OHLCV candle data.",
-  "homepage": "https://stocktipsarena.com",
-  "license": "CC-BY-4.0",
-  "keywords": [
-    "NSE",
-    "Indian Stock Market",
-    "SEBI Research Analysts",
-    "Stock Price Targets",
-    "Quantitative Finance"
+  "name": "stocktipsarena-call-outcomes-study",
+  "title": "StockTipsArena Call Outcomes Study",
+  "version": "2026-11-30",
+  "description": "Data extraction errors are possible. Calls were extracted automatically, and the full dataset has not been hand-verified. Companies, analysts, prices, dates, call types or horizons may be wrong. These figures describe only calls recorded by StockTipsArena that met this study's rules. They do not measure all analysts or sources, or predict future results. It replaces the 1 November 2026 version, which is withdrawn.",
+  "homepage": "https://stocktipsarena.com/press",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
   ],
   "resources": [
     {
-      "name": "horizon_outcomes_2026",
-      "path": "data/horizon_outcomes_2026.csv",
+      "name": "call-outcomes-csv",
+      "path": "data/call_outcomes_2026-11-30.csv",
       "format": "csv"
     },
     {
-      "name": "sector_outcomes_2026",
-      "path": "data/sector_outcomes_2026.csv",
-      "format": "csv"
-    },
-    {
-      "name": "stock_consensus_top60_2026",
-      "path": "data/stock_consensus_top60_2026.csv",
-      "format": "csv"
-    },
-    {
-      "name": "benchmark_summary_2026",
-      "path": "data/benchmark_summary_2026.json",
+      "name": "call-outcomes-json",
+      "path": "data/call_outcomes_2026-11-30.json",
       "format": "json"
     }
   ]
